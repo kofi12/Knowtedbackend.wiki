@@ -10,7 +10,7 @@ As seen in the diagram, there are 4 main components/layers. These are Domain, Pr
 
 The domain layer contains Entities, Value Objects and Aggregates. Entities are the primary constituent here and have a key role.
 An entity represents data that is core to the business like Users and Courses for example. Along with attributes an entity also have invariants which define the business rules. For example a Course entity must have a course_code and that code cannot be more than 4 characters for example. This can be considered a business rule, the entity is responsible for validating these rules and invariants. 
-When a particular business rule or function is complex or involves an aggregate of entities, then we create a DomainService and define that function there. The domain provides repository interfaces, these interfaces define functions that the infrastructure should implement. Lastly the Domain remains pure meaning it doesn't depend on any other components.
+When a particular business rule or function is complex or involves an aggregate of entities, then we create a DomainService and define that function there. The domain provides repository interfaces, these interfaces define functions that the infrastructure should implement. Lastly the Domain remains pure meaning it doesn't depend on any other layers.
 
 #### Presentation
 
