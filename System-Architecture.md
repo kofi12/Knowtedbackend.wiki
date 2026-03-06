@@ -26,4 +26,13 @@ The infrastructure layer deals with external dependencies like databases and 3rd
 
 
 
-<img width="401" height="938" alt="Knowted_revised drawio" src="https://github.com/user-attachments/assets/7d3df893-306e-4376-9c3e-7d473e4ba97f" />
+
+<img width="1160" height="476" alt="image" src="https://github.com/user-attachments/assets/d7fe6a2c-08d3-4642-9186-a94ab4e7f8d1" />
+
+
+
+
+
+<img width="1071" height="758" alt="Knowted-Page-3 drawio (1)" src="https://github.com/user-attachments/assets/56972e2d-649d-487f-a037-6fd0c8883d5c" />
+
+
